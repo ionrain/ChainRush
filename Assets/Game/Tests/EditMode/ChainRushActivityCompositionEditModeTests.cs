@@ -688,8 +688,8 @@ namespace ChainRush.Tests.EditMode
             Assert.IsTrue(healCatalog.CooldownEnabled);
             Assert.IsTrue(healCatalog.ReadyAtStart);
             Assert.AreEqual(450L, ReadField<long>(healCatalog, "cooldown"));
-            Assert.IsTrue(release.Content.All(content => content.Source is PopulationCatalogContentSourceData catalog
-                && catalog.SelectionType == PopulationCatalogSelectionType.DeterministicRandom));
+            Assert.IsTrue(release.Content.All(content => content.Source is PopulationCatalogContentSourceData
+                && content.SelectionType == PopulationContentSelectionType.DeterministicRandom));
             var match = populationAgent.MatchConditions.OfType<ObjectiveConditionMaterializedRegionCoverage>().Single();
             Assert.IsTrue(match.Space.Matches(success.Space));
             Assert.AreSame(match.EconomyAsset, success.EconomyAsset);

@@ -5,60 +5,56 @@ using System.Threading;
 using System.Threading.Tasks;
 using Core.Storage;
 using Core.Storage.Adapters;
+using Core.Storage.Internal;
 
 namespace ChainRush.Tests.PlayMode
 {
     // minimum seam: the same fresh authored profile for both variants; no reads or writes of user saves.
-    internal sealed class BuildingComparisonStorage : IStorageRuntime, IDisposable
+    internal sealed class BuildingComparisonStorage : ISettingsStore, IDisposable
     {
         static readonly FieldInfo RuntimeField = typeof(StorageService).GetField("_runtime",
             BindingFlags.NonPublic | BindingFlags.Static);
         readonly IStorageRuntime _previous = (IStorageRuntime)RuntimeField.GetValue(null);
-        readonly DefaultSettingsValueCodec _codec = new();
-        readonly Dictionary<(SettingsContext, SettingsKey, Type), FrozenValue> _current = new();
+        readonly Dictionary<SettingsContext, SettingsEnvelope> _files = new();
+        internal IStorageRuntime Runtime { get; private set; }
         internal int BaselineKeys => 0;
-        internal void BeginVariant() => _current.Clear();
+
+        internal void BeginVariant()
+        {
+            _files.Clear();
+            Runtime = new DefaultStorageRuntime(new NullRemoteSettingsSource(), this,
+                new BuildingComparisonStorage(), new DefaultsSettingsSource(), new DefaultSettingsValueCodec());
+        }
+
         public void Dispose() => StorageService.InstallRuntime(_previous);
 
-        public ValueTask<SettingsReadResult<T>> GetAsync<T>(SettingsKey key, SettingsContext context,
-            SettingsReadOptions options, CancellationToken cancellationToken)
+        static SettingsEnvelope Copy(SettingsEnvelope source) => new()
         {
-            _current.TryGetValue((context, key, typeof(T)), out var record);
-            return new ValueTask<SettingsReadResult<T>>(new SettingsReadResult<T>(record.Found,
-                record.Found ? _codec.Decode<T>(record.Payload) : default, record.Source, record.Schema));
-        }
-        public ValueTask SetAsync<T>(SettingsKey key, T value, SettingsContext context,
-            SettingsWriteOptions options, CancellationToken cancellationToken)
+            SchemaVersion = source.SchemaVersion,
+            Records = source.Records.ConvertAll(record => record.Clone())
+        };
+
+        public ValueTask<SettingsEnvelope> ReadAllAsync(SettingsContext context, CancellationToken token) =>
+            new(_files.TryGetValue(context, out var file) ? Copy(file) : new SettingsEnvelope());
+
+        public ValueTask WriteAllAsync(SettingsEnvelope file, SettingsContext context, CancellationToken token)
         {
-            _current[(context, key, typeof(T))] = new FrozenValue(true, _codec.Encode(value),
-                SettingsSourceType.LocalFile, SettingsSchema.CurrentVersion);
+            _files[context] = Copy(file);
             return default;
         }
-        public ValueTask<bool> RemoveAsync(SettingsKey key, SettingsContext context, CancellationToken cancellationToken)
+
+        public ValueTask<SettingsRecord> TryReadAsync(SettingsKey key, SettingsContext context, CancellationToken token) =>
+            new(_files.TryGetValue(context, out var file) ? file.Records.Find(r => r.Key.Equals(key))?.Clone() : null);
+
+        public ValueTask WriteAsync(SettingsRecord record, SettingsContext context, CancellationToken token)
         {
-            bool found = false;
-            var keys = new HashSet<(SettingsContext, SettingsKey, Type)>(_current.Keys);
-            foreach (var identity in keys)
-                if (identity.Item1.Equals(context) && identity.Item2.Equals(key))
-                { found = true; _current[identity] = default; }
-            return new ValueTask<bool>(found);
-        }
-        public ValueTask ResetContextAsync(SettingsContext context, CancellationToken cancellationToken)
-        {
-            var keys = new HashSet<(SettingsContext, SettingsKey, Type)>(_current.Keys);
-            foreach (var identity in keys)
-                if (identity.Item1.Equals(context)) _current[identity] = default;
+            if (!_files.TryGetValue(context, out var file)) _files[context] = file = new SettingsEnvelope();
+            file.Records.RemoveAll(r => r.Key.Equals(record.Key));
+            file.Records.Add(record.Clone());
             return default;
         }
-        public ValueTask SyncAsync(SettingsContext context, CancellationToken cancellationToken) => default;
-        readonly struct FrozenValue
-        {
-            internal readonly bool Found;
-            internal readonly string Payload;
-            internal readonly SettingsSourceType Source;
-            internal readonly int Schema;
-            internal FrozenValue(bool found, string payload, SettingsSourceType source, int schema)
-            { Found = found; Payload = payload; Source = source; Schema = schema; }
-        }
+
+        public ValueTask<bool> RemoveAsync(SettingsKey key, SettingsContext context, CancellationToken token) =>
+            new(_files.TryGetValue(context, out var file) && file.Records.RemoveAll(r => r.Key.Equals(key)) != 0);
     }
 }

@@ -1,0 +1,56 @@
+16:05:42 | INFO: Data are loaded, start creating Blender stuff
+16:05:42 | INFO: Blender create Mesh node 0
+16:05:42 | INFO: glTF import finished in 0.02s
+/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Editor/SourcePreparation/export_display_models.py:73: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat.use_nodes:
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Tower/Tower.fbx'
+export finished in 0.0117 sec.
+EXPORTED Tower
+16:05:42 | INFO: Data are loaded, start creating Blender stuff
+16:05:42 | INFO: Blender create Mesh node 0
+16:05:42 | INFO: glTF import finished in 0.01s
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Wall/Wall.fbx'
+export finished in 0.0046 sec.
+EXPORTED Wall
+16:05:42 | INFO: Data are loaded, start creating Blender stuff
+16:05:42 | INFO: Blender create Mesh node 0
+16:05:42 | INFO: glTF import finished in 0.01s
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Gate/Gate.fbx'
+export finished in 0.0090 sec.
+EXPORTED Gate
+16:05:42 | INFO: Data are loaded, start creating Blender stuff
+16:05:42 | INFO: Blender create Mesh node 0
+16:05:42 | INFO: glTF import finished in 0.01s
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/SwordsmenBarracks/SwordsmenBarracks.fbx'
+export finished in 0.0074 sec.
+EXPORTED SwordsmenBarracks
+16:05:42 | INFO: Data are loaded, start creating Blender stuff
+16:05:42 | INFO: Blender create Mesh node 0
+16:05:42 | INFO: glTF import finished in 0.01s
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/ArchersTent/ArchersTent.fbx'
+export finished in 0.0079 sec.
+EXPORTED ArchersTent
+00:01.727  blend            | Read blend: "/Users/ionrain/Documents/Codex/HumanSwordsman/blender/kaykit_v03_equipped/HumanSwordsman_kaykit_v03_equipped.blend"
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Swordsman/Swordsman.fbx'
+export finished in 0.0084 sec.
+EXPORTED Swordsman
+00:02.104  blend            | Read blend: "/Users/ionrain/Documents/Codex/HumanArcher/blender/kaykit_v03_equipped/HumanArcher_kaykit_v03_equipped.blend"
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Archer/Archer.fbx'
+export finished in 0.0083 sec.
+EXPORTED Archer
+00:02.524  blend            | Read blend: "/Users/ionrain/Documents/Codex/SwordmanHero/blender/tripo_kaykit_v01/SwordmanHeroTripo_kaykit_v01.blend"
+
+FBX export starting... '/Users/ionrain/ChainRush/Assets/EnvironmentPrototype/Models/Hero/Hero.fbx'
+export finished in 0.0212 sec.
+EXPORTED Hero
+DISPLAY EXPORT COMPLETE
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

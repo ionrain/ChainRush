@@ -715,11 +715,11 @@ namespace ChainRush.Editor
                     CreateBoardRegionQuery(LoadRequired<TaxonomyTermData>(BoardCellTagPath)), shapeRules,
                     new List<PopulationContentRuleData>
                     {
-                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(PopulationCatalogPath), PopulationCatalogSelectionType.DeterministicRandom), 0.175f),
-                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/BuffsPopulationCatalog.asset"), PopulationCatalogSelectionType.DeterministicRandom), 0.175f),
-                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/SkillsPopulationCatalog.asset"), PopulationCatalogSelectionType.DeterministicRandom), 0.175f),
-                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/BoostersPopulationCatalog.asset"), PopulationCatalogSelectionType.DeterministicRandom), 0.175f),
-                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/GoldPopulationCatalog.asset"), PopulationCatalogSelectionType.DeterministicRandom), 0.3f)
+                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(PopulationCatalogPath)), 0.175f, PopulationContentSelectionType.DeterministicRandom),
+                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/BuffsPopulationCatalog.asset")), 0.175f, PopulationContentSelectionType.DeterministicRandom),
+                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/SkillsPopulationCatalog.asset")), 0.175f, PopulationContentSelectionType.DeterministicRandom),
+                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/BoostersPopulationCatalog.asset")), 0.175f, PopulationContentSelectionType.DeterministicRandom),
+                        new PopulationContentRuleData(new PopulationCatalogContentSourceData(LoadRequired<ProductionCatalogData>(BoardRoot + "/Production/GoldPopulationCatalog.asset")), 0.3f, PopulationContentSelectionType.DeterministicRandom)
                     })
             });
         }

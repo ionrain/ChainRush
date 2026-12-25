@@ -1,0 +1,267 @@
+{
+  "models": [
+    {
+      "name": "Tower",
+      "source": "/Users/ionrain/Documents/Codex/Base/Tower.glb",
+      "file": "Models/Tower/Tower.fbx",
+      "materials": [
+        {
+          "name": "Tower_Material_01",
+          "original": "Material_0",
+          "texture": "Models/Tower/Tower_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.9526360034942627,
+      "normalized_size_blender": [
+        0.5525373816490173,
+        0.5668891072273254,
+        1.0
+      ],
+      "display_pose": "source",
+      "vertices": 3332
+    },
+    {
+      "name": "Wall",
+      "source": "/Users/ionrain/Documents/Codex/Base/Wall.glb",
+      "file": "Models/Wall/Wall.fbx",
+      "materials": [
+        {
+          "name": "Wall_Material_01",
+          "original": "Material_0",
+          "texture": "Models/Wall/Wall_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.5366219878196716,
+      "normalized_size_blender": [
+        1.7852567434310913,
+        0.4886251389980316,
+        1.0
+      ],
+      "display_pose": "source",
+      "vertices": 1466
+    },
+    {
+      "name": "Gate",
+      "source": "/Users/ionrain/Documents/Codex/Base/LockTower.glb",
+      "file": "Models/Gate/Gate.fbx",
+      "materials": [
+        {
+          "name": "Gate_Material_01",
+          "original": "Material_0",
+          "texture": "Models/Gate/Gate_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.9541020095348358,
+      "normalized_size_blender": [
+        0.8398147821426392,
+        0.7241552472114563,
+        1.0
+      ],
+      "display_pose": "source",
+      "vertices": 3047
+    },
+    {
+      "name": "SwordsmenBarracks",
+      "source": "/Users/ionrain/Documents/Codex/Base/SwordsmanBarrack.glb",
+      "file": "Models/SwordsmenBarracks/SwordsmenBarracks.fbx",
+      "materials": [
+        {
+          "name": "SwordsmenBarracks_Material_01",
+          "original": "Material_0",
+          "texture": "Models/SwordsmenBarracks/SwordsmenBarracks_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.9238280057907104,
+      "normalized_size_blender": [
+        1.0375263690948486,
+        0.804967999458313,
+        0.9999999403953552
+      ],
+      "display_pose": "source",
+      "vertices": 3327
+    },
+    {
+      "name": "ArchersTent",
+      "source": "/Users/ionrain/Documents/Codex/Base/ArcherBarrack.glb",
+      "file": "Models/ArchersTent/ArchersTent.fbx",
+      "materials": [
+        {
+          "name": "ArchersTent_Material_01",
+          "original": "Material_0",
+          "texture": "Models/ArchersTent/ArchersTent_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.8598639965057373,
+      "normalized_size_blender": [
+        1.0965361595153809,
+        0.9551382660865784,
+        1.0
+      ],
+      "display_pose": "source",
+      "vertices": 3889
+    },
+    {
+      "name": "Swordsman",
+      "source": "/Users/ionrain/Documents/Codex/HumanSwordsman/blender/kaykit_v03_equipped/HumanSwordsman_kaykit_v03_equipped.blend",
+      "file": "Models/Swordsman/Swordsman.fbx",
+      "materials": [
+        {
+          "name": "Swordsman_Material_01",
+          "original": "Material_0",
+          "texture": "Models/Swordsman/Swordsman_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "name": "Swordsman_Material_02",
+          "original": "Material_0.001",
+          "texture": "Models/Swordsman/Swordsman_Material_02_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.9851391911506653,
+      "normalized_size_blender": [
+        0.5420441031455994,
+        0.7181453704833984,
+        1.0
+      ],
+      "display_pose": "Idle_A frame 1",
+      "vertices": 1545
+    },
+    {
+      "name": "Archer",
+      "source": "/Users/ionrain/Documents/Codex/HumanArcher/blender/kaykit_v03_equipped/HumanArcher_kaykit_v03_equipped.blend",
+      "file": "Models/Archer/Archer.fbx",
+      "materials": [
+        {
+          "name": "Archer_Material_01",
+          "original": "Material_0",
+          "texture": "Models/Archer/Archer_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "name": "Archer_Material_02",
+          "original": "Material_0.001",
+          "texture": "Models/Archer/Archer_Material_02_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "name": "Archer_Material_03",
+          "original": "Bowstring_ivory",
+          "texture": "",
+          "color": [
+            0.6499999761581421,
+            0.5099999904632568,
+            0.3199999928474426,
+            1.0
+          ]
+        },
+        {
+          "name": "Archer_Material_04",
+          "original": "Material_0.002",
+          "texture": "Models/Archer/Archer_Material_04_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.986572265625,
+      "normalized_size_blender": [
+        0.683702826499939,
+        0.6270484328269958,
+        1.0
+      ],
+      "display_pose": "Idle_A frame 1",
+      "vertices": 2068
+    },
+    {
+      "name": "Hero",
+      "source": "/Users/ionrain/Documents/Codex/SwordmanHero/blender/tripo_kaykit_v01/SwordmanHeroTripo_kaykit_v01.blend",
+      "file": "Models/Hero/Hero.fbx",
+      "materials": [
+        {
+          "name": "Hero_Material_01",
+          "original": "Material_0.002",
+          "texture": "Models/Hero/Hero_Material_01_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "name": "Hero_Material_02",
+          "original": "tripo_0f6a652c_9ae2_4531_8cb5_d06f8951b0c8",
+          "texture": "Models/Hero/Hero_Material_02_Albedo.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      ],
+      "source_height": 0.9828146294385078,
+      "normalized_size_blender": [
+        0.6787070631980896,
+        0.9695852398872375,
+        0.9999999403953552
+      ],
+      "display_pose": "Idle_A frame 1",
+      "vertices": 10931
+    }
+  ]
+}

@@ -121,7 +121,7 @@ namespace ChainRush.Tests.PlayMode
                         {
                             Assert.AreSame(configuredHost, host, "The comparison must use its configured runtime host.");
                             Assert.AreEqual(1, Object.FindObjectsByType<GameRuntimeHost>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length);
-                            Assert.AreSame(storage, typeof(Core.Storage.StorageService).GetField("_runtime", BindingFlags.Static | BindingFlags.NonPublic).GetValue(null));
+                            Assert.AreSame(storage.Runtime, typeof(Core.Storage.StorageService).GetField("_runtime", BindingFlags.Static | BindingFlags.NonPublic).GetValue(null));
                             Application.targetFrameRate = 300;
                             QualitySettings.vSyncCount = 0;
                             Assert.IsTrue(PlayerService.TryGet(host.RuntimeContext.PrimaryOwner, out var player));
@@ -155,7 +155,7 @@ namespace ChainRush.Tests.PlayMode
                             var entries = profileData.FindProperty("installers");
                             installer = ScriptableObject.CreateInstance<BuildingComparisonStorageInstaller>();
                             _buildingComparisonObjects.Add(installer);
-                            installer.Runtime = storage;
+                            installer.Runtime = storage.Runtime;
                             // This profile uses StorageService's default bootstrap, not a Storage installer.
                             // Append the test override at the end of the existing Infrastructure phase, before any owner loads.
                             Assert.IsFalse(sourceProfile.Installers.Any(item => item is StorageRuntimeInstallerData),

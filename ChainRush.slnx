@@ -10,6 +10,7 @@
   <Project Path="MoreMountains.InventoryEngine.csproj" />
   <Project Path="MoreMountains.Interface.csproj" />
   <Project Path="Core.EditorTools.csproj" />
+  <Project Path="ChainRush.EnvironmentPrototype.csproj" />
   <Project Path="Lofelt.NiceVibrations.Demo.csproj" />
   <Project Path="ChainRush.ActivityComposition.EditModeTests.csproj" />
   <Project Path="Core.Determinism.Testing.csproj" />
@@ -26,6 +27,7 @@
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Sirenix.OdinInspector.Modules.UnityMathematics.csproj" />
   <Project Path="Sirenix.OdinInspector.Modules.UnityLocalization.csproj" />
+  <Project Path="ChainRush.EnvironmentPrototype.Editor.csproj" />
   <Project Path="CodeStage.AFPSCounter.Editor.csproj" />
   <Project Path="Lofelt.NiceVibrations.Editor.csproj" />
   <Project Path="MoreMountains.Interface.Editor.csproj" />

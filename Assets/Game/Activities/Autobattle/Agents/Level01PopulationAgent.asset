@@ -54,6 +54,38 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 1604021969412685830
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 77f66cd0292e24a4d964384f7c5ed5c9, type: 2}
+    - rid: 1604021969412685831
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 77f66cd0292e24a4d964384f7c5ed5c9, type: 2}
+    - rid: 1604021969412685832
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 96445fc998ba14627b8ac756cd8a31b3, type: 2}
+    - rid: 1604021969412685833
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 77f66cd0292e24a4d964384f7c5ed5c9, type: 2}
+    - rid: 1604021969412685834
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: cd89acc1e42114631b643b1b71273bb5, type: 2}
+    - rid: 1604021969412685835
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 96445fc998ba14627b8ac756cd8a31b3, type: 2}
+    - rid: 1604021969412685836
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: cd89acc1e42114631b643b1b71273bb5, type: 2}
+    - rid: 1604021969412685837
+      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
+      data:
+        asset: {fileID: 11400000, guid: 77f66cd0292e24a4d964384f7c5ed5c9, type: 2}
     - rid: 6092004074608394357
       type: {class: AgentEconomyApplicabilityConditionData, ns: Core.Orchestration,
         asm: Core}
@@ -63,6 +95,7 @@ MonoBehaviour:
           owner:
             source: {fileID: 0}
           entryPath: []
+          ownerLevel: 0
         selection:
           walletTags:
           - {fileID: 11400000, guid: 6857c37d115f044e6b89ab347fc76137, type: 2}
@@ -93,6 +126,7 @@ MonoBehaviour:
             owner:
               source: {fileID: 0}
             entryPath: []
+            ownerLevel: 0
           walletTags: []
           scaleType: 0
           relativeBase: 0
@@ -134,6 +168,7 @@ MonoBehaviour:
             owner:
               source: {fileID: 0}
             entryPath: []
+            ownerLevel: 0
           walletTags:
           - {fileID: 11400000, guid: 6857c37d115f044e6b89ab347fc76137, type: 2}
           scaleType: 1
@@ -169,7 +204,7 @@ MonoBehaviour:
               max: 20
           content:
           - source:
-              rid: 6092004074608394366
+              rid: 1604021969412685830
             share: 1
             requireParticipantContent: 0
             participantContentSource: 0
@@ -215,7 +250,7 @@ MonoBehaviour:
               max: 20
           content:
           - source:
-              rid: 6092004074608394367
+              rid: 1604021969412685831
             share: 0.5
             requireParticipantContent: 0
             participantContentSource: 0
@@ -236,7 +271,7 @@ MonoBehaviour:
               requiredRuntimeTags: []
               excludedRuntimeTags: []
           - source:
-              rid: 6092004074608394368
+              rid: 1604021969412685832
             share: 0.5
             requireParticipantContent: 0
             participantContentSource: 0
@@ -282,8 +317,8 @@ MonoBehaviour:
               max: 20
           content:
           - source:
-              rid: 6092004074608394369
-            share: 0.3
+              rid: 1604021969412685833
+            share: 0.5
             requireParticipantContent: 0
             participantContentSource: 0
             participantEntries:
@@ -303,8 +338,8 @@ MonoBehaviour:
               requiredRuntimeTags: []
               excludedRuntimeTags: []
           - source:
-              rid: 6092004074608394370
-            share: 0.7
+              rid: 1604021969412685834
+            share: 0.5
             requireParticipantContent: 0
             participantContentSource: 0
             participantEntries:
@@ -349,7 +384,7 @@ MonoBehaviour:
               max: 20
           content:
           - source:
-              rid: 6092004074608394371
+              rid: 1604021969412685835
             share: 0.4
             requireParticipantContent: 0
             participantContentSource: 0
@@ -370,7 +405,7 @@ MonoBehaviour:
               requiredRuntimeTags: []
               excludedRuntimeTags: []
           - source:
-              rid: 6092004074608394372
+              rid: 1604021969412685836
             share: 0.4
             requireParticipantContent: 0
             participantContentSource: 0
@@ -391,7 +426,7 @@ MonoBehaviour:
               requiredRuntimeTags: []
               excludedRuntimeTags: []
           - source:
-              rid: 6092004074608394373
+              rid: 1604021969412685837
             share: 0.2
             requireParticipantContent: 0
             participantContentSource: 0
@@ -420,38 +455,6 @@ MonoBehaviour:
       type: {class: LongFlatProgressionData, ns: Core, asm: Core}
       data:
         value: 20
-    - rid: 6092004074608394366
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: 77f66cd0292e24a4d964384f7c5ed5c9, type: 2}
-    - rid: 6092004074608394367
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: 218a7a5574c8f444cab4eacb745cf6b9, type: 2}
-    - rid: 6092004074608394368
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: 96445fc998ba14627b8ac756cd8a31b3, type: 2}
-    - rid: 6092004074608394369
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: cd89acc1e42114631b643b1b71273bb5, type: 2}
-    - rid: 6092004074608394370
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: c7c748cba9de542afa79ccb0b9812140, type: 2}
-    - rid: 6092004074608394371
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: 96445fc998ba14627b8ac756cd8a31b3, type: 2}
-    - rid: 6092004074608394372
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: c7c748cba9de542afa79ccb0b9812140, type: 2}
-    - rid: 6092004074608394373
-      type: {class: PopulationAssetContentSourceData, ns: Core.Orchestration, asm: Core}
-      data:
-        asset: {fileID: 11400000, guid: 773ee574a8388458eacb9a3e59cec73d, type: 2}
     - rid: 6092004074608394374
       type: {class: SpatialPopulationDistributionAlgorithmData, ns: Core.Orchestration,
         asm: Core}

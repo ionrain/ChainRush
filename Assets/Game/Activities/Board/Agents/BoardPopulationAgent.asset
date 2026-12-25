@@ -54,32 +54,26 @@ MonoBehaviour:
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 1d5a88be6035845348142a2d07f8fa08, type: 2}
-        selectionType: 1
     - rid: 1001
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 1d5a88be6035845348142a2d07f8fa08, type: 2}
-        selectionType: 1
     - rid: 1002
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 24a7cf5e0b06e4dcd81cff0c3310325c, type: 2}
-        selectionType: 1
     - rid: 1003
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 3881d957fe5994dc58e313f410415ce7, type: 2}
-        selectionType: 1
     - rid: 1004
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: b2c2e3012bff24fe78357823d8966237, type: 2}
-        selectionType: 1
     - rid: 1005
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 4cc39cf67fbbd415e92305bfc4444b80, type: 2}
-        selectionType: 1
     - rid: 6092003635567525900
       type: {class: CapabilityHostCriterionData, ns: Core.Orchestration, asm: Core}
       data:
@@ -310,6 +304,7 @@ MonoBehaviour:
           content:
           - source:
               rid: 1001
+            selectionType: 1
             share: 0.175
             requireParticipantContent: 1
             participantContentSource: 1
@@ -336,6 +331,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 1002
+            selectionType: 1
             share: 0.175
             requireParticipantContent: 0
             participantContentSource: 0
@@ -357,6 +353,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 1003
+            selectionType: 1
             share: 0.175
             requireParticipantContent: 1
             participantContentSource: 1
@@ -383,6 +380,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 1004
+            selectionType: 1
             share: 0.175
             requireParticipantContent: 0
             participantContentSource: 0
@@ -404,6 +402,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 1005
+            selectionType: 1
             share: 0.3
             requireParticipantContent: 0
             participantContentSource: 0
@@ -594,6 +593,7 @@ MonoBehaviour:
           content:
           - source:
               rid: 6092004074608394339
+            selectionType: 1
             share: 0.14
             requireParticipantContent: 1
             participantContentSource: 1
@@ -620,6 +620,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 6092004074608394340
+            selectionType: 1
             share: 0.14
             requireParticipantContent: 0
             participantContentSource: 0
@@ -641,6 +642,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 6092004074608394341
+            selectionType: 1
             share: 0.14
             requireParticipantContent: 1
             participantContentSource: 1
@@ -667,6 +669,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 6092004074608394342
+            selectionType: 1
             share: 0.14
             requireParticipantContent: 0
             participantContentSource: 0
@@ -688,6 +691,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 6092004074608394343
+            selectionType: 1
             share: 0.24000001
             requireParticipantContent: 0
             participantContentSource: 0
@@ -709,6 +713,7 @@ MonoBehaviour:
               excludedRuntimeTags: []
           - source:
               rid: 1000
+            selectionType: 1
             share: 0.2
             requireParticipantContent: 1
             participantContentSource: 1
@@ -746,27 +751,22 @@ MonoBehaviour:
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 1d5a88be6035845348142a2d07f8fa08, type: 2}
-        selectionType: 1
     - rid: 6092004074608394340
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 24a7cf5e0b06e4dcd81cff0c3310325c, type: 2}
-        selectionType: 1
     - rid: 6092004074608394341
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 3881d957fe5994dc58e313f410415ce7, type: 2}
-        selectionType: 1
     - rid: 6092004074608394342
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: b2c2e3012bff24fe78357823d8966237, type: 2}
-        selectionType: 1
     - rid: 6092004074608394343
       type: {class: PopulationCatalogContentSourceData, ns: Core.Orchestration, asm: Core}
       data:
         catalog: {fileID: 11400000, guid: 4cc39cf67fbbd415e92305bfc4444b80, type: 2}
-        selectionType: 1
     - rid: 6092004074608394350
       type: {class: GridPopulationDistributionAlgorithmData, ns: Core.Orchestration,
         asm: Core}

@@ -369,7 +369,7 @@ namespace ChainRush.Editor
             try
             {
                 ConfigureProjectionBinding(root, unit.Id);
-                var visual = SkeletonAnimation.NewSkeletonAnimationGameObject(form.spineData);
+                var visual = SkeletonAnimation.NewSkeletonAnimationGameObject(form.spineData).skeletonRenderer;
                 visual.transform.SetParent(root.transform, false);
                 visual.transform.localRotation = Quaternion.Euler(90, 0, 0);
                 visual.transform.localScale = Vector3.one * 0.8f;

@@ -56,24 +56,25 @@ public class MMF_SpineGraphicAnimation : MMF_Feedback {
 		base.CustomInitialization(owner);
         if (ClearState) {
             SpineAnimator?.Clear();
-            SpineAnimator?.AnimationState.ClearTracks();
+            SpineAnimator?.GetComponent<SkeletonAnimation>().AnimationState?.ClearTracks();
         }
 	}
 
     protected override void CustomPlayFeedback(Vector3 position, float feedbacksIntensity = 1) {
         if (!Active || !FeedbackTypeAuthorized)
             return;
+        var state = SpineAnimator.GetComponent<SkeletonAnimation>().AnimationState;
         if (Mode == Modes.Set)
-            SpineAnimator.AnimationState.SetAnimation(Track, Name, Loop); 
+            state.SetAnimation(Track, Name, Loop);
         else 
-            SpineAnimator.AnimationState.AddAnimation(Track, Name, Loop, Delay);
+            state.AddAnimation(Track, Name, Loop, Delay);
 
         if (!Loop && AddEmpty)
-            SpineAnimator.AnimationState.AddEmptyAnimation(Track, StopMixDuration, EmptyDelay);
+            state.AddEmptyAnimation(Track, StopMixDuration, EmptyDelay);
     }
 
     protected override void CustomStopFeedback(Vector3 position, float feedbacksIntensity = 1.0f) {
-        SpineAnimator.AnimationState.SetEmptyAnimation(Track, StopMixDuration);
+        SpineAnimator.GetComponent<SkeletonAnimation>().AnimationState.SetEmptyAnimation(Track, StopMixDuration);
     }
 
 	protected override void CustomReset() {
@@ -84,7 +85,7 @@ public class MMF_SpineGraphicAnimation : MMF_Feedback {
 
         if (ClearState) {
             SpineAnimator?.Clear();
-            SpineAnimator?.AnimationState.ClearTracks();
+            SpineAnimator?.GetComponent<SkeletonAnimation>().AnimationState?.ClearTracks();
         }
     }
 

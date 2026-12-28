@@ -32,7 +32,7 @@ public class CellTrapData {
 
 public class CellTrap : CellItem {
     [SerializeField] MMF_Player blockFeedback;
-    [SerializeField] Dictionary<TrapType, CellTrapData> options = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<TrapType, CellTrapData> options = new();
     
     public TrapType TrapType { get; private set; }
 

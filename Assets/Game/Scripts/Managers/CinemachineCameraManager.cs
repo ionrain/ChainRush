@@ -12,7 +12,7 @@ public class CinemachineCameraManager :SerializedMonoBehaviour,
 {
     [SerializeField] CinemachineCamera cinemachine;
     [SerializeField] BoxCollider2D confinerBox;
-    [SerializeField] Dictionary<Transform, float> offsetTargets = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<Transform, float> offsetTargets = new();
 
     float _goalDistance;
 

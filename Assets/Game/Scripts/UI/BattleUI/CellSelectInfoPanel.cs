@@ -12,7 +12,7 @@ public class CellSelectInfoPanel : SerializedMonoBehaviour, MMEventListener<Cell
     [SerializeField] CellSelectInfoMode mode;
 
     [SerializeField] RectTransform panelRoot;
-    [SerializeField] Dictionary<CellItemType, IconMultiTextItem> itemPrefabs = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<CellItemType, IconMultiTextItem> itemPrefabs = new();
     [SerializeField] LocalizedString levelFormat;
 
     [Header("Item Data")]

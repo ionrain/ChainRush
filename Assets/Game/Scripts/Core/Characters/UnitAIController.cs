@@ -80,7 +80,7 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
     UnitAIProfile _aiProfile;
 
     // Target distribution
-    int _reservedEnemyInstanceId = -1;
+    UnityEngine.EntityId _reservedEnemyInstanceId = UnityEngine.EntityId.None;
 
     // Catch-up
     bool _isCatchingUp;
@@ -261,9 +261,9 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
         // Prevents the unit from walking toward a dead enemy for up to targetEvaluationInterval.
         if (_targetReason == TargetReason.Enemy && !IsReservedEnemyValid()) {
             // Release reservation immediately so other units see updated counts
-            if (_reservedEnemyInstanceId >= 0 && _unitManager != null) {
+            if (_reservedEnemyInstanceId != UnityEngine.EntityId.None && _unitManager != null) {
                 _unitManager.ReleaseEnemy(_reservedEnemyInstanceId);
-                _reservedEnemyInstanceId = -1;
+                _reservedEnemyInstanceId = UnityEngine.EntityId.None;
             }
             _forceReevaluate = true;
         }
@@ -470,14 +470,14 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
     /// </summary>
     void ApplyTarget(Transform target, TargetReason reason) {
         // Reservation management: determine new instanceId
-        int newInstanceId = (reason == TargetReason.Enemy && target != null)
-            ? target.gameObject.GetInstanceID()
-            : -1;
+        var newInstanceId = (reason == TargetReason.Enemy && target != null)
+            ? target.gameObject.GetEntityId()
+            : UnityEngine.EntityId.None;
 
         // Release previous reservation only if target actually changed
-        if (_reservedEnemyInstanceId >= 0 && _reservedEnemyInstanceId != newInstanceId && _unitManager != null) {
+        if (_reservedEnemyInstanceId != UnityEngine.EntityId.None && _reservedEnemyInstanceId != newInstanceId && _unitManager != null) {
             _unitManager.ReleaseEnemy(_reservedEnemyInstanceId);
-            _reservedEnemyInstanceId = -1;
+            _reservedEnemyInstanceId = UnityEngine.EntityId.None;
         }
 
         if (reason == TargetReason.Enemy)
@@ -500,7 +500,7 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
                 : (Vector2)transform.position;
 
             // Reserve the new enemy (only if not already reserved — same id)
-            if (newInstanceId >= 0 && newInstanceId != _reservedEnemyInstanceId && _unitManager != null) {
+            if (newInstanceId != UnityEngine.EntityId.None && newInstanceId != _reservedEnemyInstanceId && _unitManager != null) {
                 _reservedEnemyInstanceId = newInstanceId;
                 _unitManager.ReserveEnemy(_reservedEnemyInstanceId);
             }
@@ -653,7 +653,7 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
             anyValidCandidate = true;
 
             int assignedCount = _unitManager != null
-                ? _unitManager.GetAssignedCount(candidate.gameObject.GetInstanceID())
+                ? _unitManager.GetAssignedCount(candidate.gameObject.GetEntityId())
                 : 0;
 
             float score = wHero / (0.5f + dHero)
@@ -772,9 +772,9 @@ public class UnitAIController : MonoBehaviour, MMEventListener<UnitActionEvent>,
         _engagedUnits.Remove(this);
 
         // Release enemy reservation
-        if (_reservedEnemyInstanceId >= 0 && _unitManager != null) {
+        if (_reservedEnemyInstanceId != UnityEngine.EntityId.None && _unitManager != null) {
             _unitManager.ReleaseEnemy(_reservedEnemyInstanceId);
-            _reservedEnemyInstanceId = -1;
+            _reservedEnemyInstanceId = UnityEngine.EntityId.None;
         }
 
         if (_heroUnit != null)

@@ -19,7 +19,7 @@ public class WeaponManager : SerializedMonoBehaviour {
     [SerializeField] Character owner;
     [SerializeField] string spineEvent = "Attack";
     [SerializeField] SpineSkeletonModel spineModel;
-    [SerializeField] Dictionary<Weapon, WeaponActionData> weapons = new Dictionary<Weapon, WeaponActionData>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<Weapon, WeaponActionData> weapons = new Dictionary<Weapon, WeaponActionData>();
 
     List<Weapon> _weaponsList = new List<Weapon>();
     Weapon _lastWeapon;

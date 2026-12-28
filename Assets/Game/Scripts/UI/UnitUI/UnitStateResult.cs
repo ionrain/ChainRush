@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 
 public class UnitStateResult : SerializedMonoBehaviour {
-    [SerializeField] Dictionary<UnitState, UnityEvent> events = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<UnitState, UnityEvent> events = new();
 
     UnitData _data;
 

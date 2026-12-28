@@ -8,7 +8,7 @@ using UnityEngine.UI;
 public class IconMultiTextItem : SerializedMonoBehaviour {
     [SerializeField] protected Image icon;
     [SerializeField] protected List<TextMeshProUGUI> labels = new List<TextMeshProUGUI>();
-    [SerializeField] protected Dictionary<TextMeshProUGUI, GameObject> delimiters = new Dictionary<TextMeshProUGUI, GameObject>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<TextMeshProUGUI, GameObject> delimiters = new Dictionary<TextMeshProUGUI, GameObject>();
     [SerializeField] protected bool canChangeColor;
 
     public virtual void Setup(Sprite sprite, List<string> texts) {

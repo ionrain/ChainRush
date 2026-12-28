@@ -8,8 +8,8 @@ public class RewardContainer : SerializedMonoBehaviour {
     [SerializeField] protected RewardListPopup bubble;
     [SerializeField] protected float xPivot = 0.5f;
     [SerializeField] protected Image icon;
-    [SerializeField] protected Dictionary<RewardState, Sprite> stateSprites = new Dictionary<RewardState, Sprite>();
-    [SerializeField] protected Dictionary<RewardState, ParticleSystem> stateFXs = new Dictionary<RewardState, ParticleSystem>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<RewardState, Sprite> stateSprites = new Dictionary<RewardState, Sprite>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<RewardState, ParticleSystem> stateFXs = new Dictionary<RewardState, ParticleSystem>();
 
     [Header("Events")]
     [SerializeField] UnityEvent OnOpen;

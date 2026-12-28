@@ -32,8 +32,8 @@ public class BattlePanel : SerializedMonoBehaviour, MMEventListener<RewardEvent>
     [SerializeField] Progressbar progressbar;
 
     [Header("Markers")]
-    [SerializeField] Dictionary<RewardType, IconTextItem> rewardItems = new();
-    [SerializeField] Dictionary<LevelState, GameObject> markerPrefabs = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<RewardType, IconTextItem> rewardItems = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<LevelState, GameObject> markerPrefabs = new();
     [SerializeField] GameObject activeMarkerPrefab;
 
     bool _enoughEnergy;

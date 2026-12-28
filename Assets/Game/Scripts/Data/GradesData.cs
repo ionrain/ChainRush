@@ -19,7 +19,7 @@ public class GradeData {
 
 [CreateAssetMenu(fileName = "New GradesData", menuName = "Game/GradesData", order = 13)]
 public class GradesData : SerializedScriptableObject {
-    [SerializeField] Dictionary<Grade, GradeData> grades = new Dictionary<Grade, GradeData>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<Grade, GradeData> grades = new Dictionary<Grade, GradeData>();
 
     public GradeData GetData(Grade grade) => grades.ContainsKey(grade) ? grades[grade] : null;
 }

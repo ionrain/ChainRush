@@ -47,6 +47,7 @@ Material:
     - _Cutoff: 0.1
     - _DarkColorAlphaAdditive: 0
     - _DstBlend: 10
+    - _Fill: 0
     - _FillPhase: 0
     - _Hue: 0
     - _OutlineMipLevel: 0

@@ -70845,6 +70845,7 @@ GameObject:
   - component: {fileID: 335036082}
   - component: {fileID: 335036084}
   - component: {fileID: 335036083}
+  - component: {fileID: 2000000000}
   m_Layer: 0
   m_Name: AvatarSpine
   m_TagString: Untagged
@@ -70899,9 +70900,6 @@ MonoBehaviour:
   initialSkinName: 
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: Idle
-  startingLoop: 1
-  timeScale: 1
   freeze: 0
   layoutScaleMode: 0
   referenceSize: {x: 440.86658, y: 479.67}
@@ -70922,18 +70920,34 @@ MonoBehaviour:
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  meshGenerator:
-    settings:
-      useClipping: 1
-      zSpacing: 0
-      tintBlack: 0
-      canvasGroupCompatible: 0
-      pmaVertexColors: 0
-      addNormals: 0
-      calculateTangents: 0
-      immutableTriangles: 0
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    canvasGroupCompatible: 0
+    pmaVertexColors: 0
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &2000000000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335036081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
   unscaledTime: 0
+  wasDeprecatedTransferred: 1
 --- !u!222 &335036084
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -108652,6 +108666,7 @@ GameObject:
   - component: {fileID: 436704738}
   - component: {fileID: 436704740}
   - component: {fileID: 436704739}
+  - component: {fileID: 2000000001}
   m_Layer: 0
   m_Name: Spine
   m_TagString: Untagged
@@ -108706,9 +108721,6 @@ MonoBehaviour:
   initialSkinName: default
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: Idle
-  startingLoop: 1
-  timeScale: 1
   freeze: 0
   layoutScaleMode: 0
   referenceSize: {x: 1099.726, y: 1177.6158}
@@ -108729,18 +108741,34 @@ MonoBehaviour:
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  meshGenerator:
-    settings:
-      useClipping: 1
-      zSpacing: 0
-      tintBlack: 0
-      canvasGroupCompatible: 0
-      pmaVertexColors: 1
-      addNormals: 0
-      calculateTangents: 0
-      immutableTriangles: 0
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    canvasGroupCompatible: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &2000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436704737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
   unscaledTime: 0
+  wasDeprecatedTransferred: 1
 --- !u!222 &436704740
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -131774,6 +131802,7 @@ GameObject:
   - component: {fileID: 546176763}
   - component: {fileID: 546176765}
   - component: {fileID: 546176764}
+  - component: {fileID: 2000000002}
   m_Layer: 0
   m_Name: AvatarSpine
   m_TagString: Untagged
@@ -131828,9 +131857,6 @@ MonoBehaviour:
   initialSkinName: 
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: Idle
-  startingLoop: 1
-  timeScale: 1
   freeze: 0
   layoutScaleMode: 0
   referenceSize: {x: 440.86658, y: 479.67}
@@ -131851,18 +131877,34 @@ MonoBehaviour:
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  meshGenerator:
-    settings:
-      useClipping: 1
-      zSpacing: 0
-      tintBlack: 0
-      canvasGroupCompatible: 1
-      pmaVertexColors: 0
-      addNormals: 0
-      calculateTangents: 0
-      immutableTriangles: 0
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    canvasGroupCompatible: 1
+    pmaVertexColors: 0
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &2000000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 546176762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
   unscaledTime: 0
+  wasDeprecatedTransferred: 1
 --- !u!222 &546176765
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -505989,6 +506031,7 @@ GameObject:
   - component: {fileID: 1955617927}
   - component: {fileID: 1955617929}
   - component: {fileID: 1955617928}
+  - component: {fileID: 2000000003}
   m_Layer: 0
   m_Name: SpineShadow
   m_TagString: Untagged
@@ -506043,9 +506086,6 @@ MonoBehaviour:
   initialSkinName: default
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: Idle
-  startingLoop: 1
-  timeScale: 1
   freeze: 0
   layoutScaleMode: 0
   referenceSize: {x: 1099.726, y: 1177.6158}
@@ -506066,18 +506106,34 @@ MonoBehaviour:
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  meshGenerator:
-    settings:
-      useClipping: 1
-      zSpacing: 0
-      tintBlack: 0
-      canvasGroupCompatible: 0
-      pmaVertexColors: 1
-      addNormals: 0
-      calculateTangents: 0
-      immutableTriangles: 0
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    canvasGroupCompatible: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &2000000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955617926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
   unscaledTime: 0
+  wasDeprecatedTransferred: 1
 --- !u!222 &1955617929
 CanvasRenderer:
   m_ObjectHideFlags: 0

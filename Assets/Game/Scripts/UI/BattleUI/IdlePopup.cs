@@ -11,7 +11,7 @@ public class IdlePopup : Popup<ResourcesData> {
     [SerializeField] IconTextItem itemPrefab;
     [SerializeField] TextMeshProUGUI timeLabel;
     [SerializeField] LocalizedString timePattern;
-    [SerializeField] Dictionary<ResourceType, TextMeshProUGUI> resourceLabels = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<ResourceType, TextMeshProUGUI> resourceLabels = new();
     [SerializeField] LocalizedString resourcePattern;
 
     string _resourcePattern = "{0} / h";

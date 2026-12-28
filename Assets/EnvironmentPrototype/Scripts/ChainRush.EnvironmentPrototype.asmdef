@@ -1,6 +1,6 @@
 {
   "name": "ChainRush.EnvironmentPrototype",
   "rootNamespace": "ChainRush.EnvironmentPrototype",
-  "references": ["Unity.Splines", "Unity.Mathematics"],
+  "references": ["Unity.Splines"],
   "autoReferenced": true
 }

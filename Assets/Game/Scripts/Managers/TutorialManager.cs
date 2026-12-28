@@ -50,7 +50,7 @@ public class TutorialManager : SerializedMonoBehaviour, MMEventListener<Tutorial
 
     public static bool ShowTutorial => PlayerPrefs.GetInt(TutorialParamName, 0) == 1;
 
-    [SerializeField] Dictionary<TutorialStep, TutorialPanel> steps = new Dictionary<TutorialStep, TutorialPanel>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<TutorialStep, TutorialPanel> steps = new Dictionary<TutorialStep, TutorialPanel>();
     [SerializeField] bool markComplete;
 
     void ClearPlayerPrefs() {

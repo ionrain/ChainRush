@@ -6,7 +6,7 @@ public class UnitAttributesPopup : Popup<Dictionary<ElementalAttribute, float>> 
     [Header("Hero Attributes Popup")]
     [SerializeField] ElementsData elements;
     [SerializeField] AttributesData attributes;
-    [SerializeField] Dictionary<ElementalAttribute, IconTextItem> labels = new Dictionary<ElementalAttribute, IconTextItem>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<ElementalAttribute, IconTextItem> labels = new Dictionary<ElementalAttribute, IconTextItem>();
     [SerializeField] Color zeroColor = Color.white;
     [SerializeField] Color nonZeroColor = Color.white;
 

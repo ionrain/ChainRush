@@ -61,17 +61,18 @@ public class MMF_SpineSkeletonAnimation : MMF_Feedback {
     protected override void CustomPlayFeedback(Vector3 position, float feedbacksIntensity = 1) {
         if (!Active || !FeedbackTypeAuthorized)
             return;
+        var state = SpineAnimator.AnimationState;
         if (Mode == Modes.Set)
-            SpineAnimator.state.SetAnimation(Track, Name, Loop); 
+            state.SetAnimation(Track, Name, Loop);
         else 
-            SpineAnimator.state.AddAnimation(Track, Name, Loop, Delay);
+            state.AddAnimation(Track, Name, Loop, Delay);
 
         if (!Loop && AddEmpty)
-            SpineAnimator.state.AddEmptyAnimation(Track, StopMixDuration, EmptyDelay);
+            state.AddEmptyAnimation(Track, StopMixDuration, EmptyDelay);
     }
 
     protected override void CustomStopFeedback(Vector3 position, float feedbacksIntensity = 1.0f) {
-        SpineAnimator.state.SetEmptyAnimation(Track, StopMixDuration);
+        SpineAnimator.AnimationState.SetEmptyAnimation(Track, StopMixDuration);
     }
 
 	protected override void CustomReset() {

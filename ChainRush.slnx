@@ -20,15 +20,18 @@
   <Project Path="ChainRush.ActivityComposition.PlayModeTests.csproj" />
   <Project Path="Sirenix.OdinInspector.Modules.Unity.Addressables.csproj" />
   <Project Path="Core.Determinism.PlayModeTests.csproj" />
+  <Project Path="Morboo.Physics.Box2D.csproj" />
   <Project Path="MoreMountains.TopDownEngine.InputSystem.csproj" />
   <Project Path="MoreMountains.TopDownEngine.Editor.csproj" />
   <Project Path="Assembly-CSharp-Editor-firstpass.csproj" />
+  <Project Path="Morboo.Feel.Spine.csproj" />
   <Project Path="CodeStage.AFPSCounter.Examples.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Sirenix.OdinInspector.Modules.UnityMathematics.csproj" />
   <Project Path="Sirenix.OdinInspector.Modules.UnityLocalization.csproj" />
   <Project Path="ChainRush.EnvironmentPrototype.Editor.csproj" />
   <Project Path="CodeStage.AFPSCounter.Editor.csproj" />
+  <Project Path="Morboo.Feel.Editor.csproj" />
   <Project Path="Lofelt.NiceVibrations.Editor.csproj" />
   <Project Path="MoreMountains.Interface.Editor.csproj" />
 </Solution>

@@ -1,7 +1,7 @@
 {
   "name": "ChainRush.EnvironmentPrototype.Editor",
   "rootNamespace": "ChainRush.EnvironmentPrototype.Editor",
-  "references": ["ChainRush.EnvironmentPrototype", "Unity.Splines", "Unity.Mathematics", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "references": ["ChainRush.EnvironmentPrototype", "Unity.Splines", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
   "includePlatforms": ["Editor"],
   "autoReferenced": true
 }

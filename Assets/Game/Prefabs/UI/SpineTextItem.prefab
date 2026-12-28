@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 8513850488943931307}
   - component: {fileID: 6281735125623000595}
   - component: {fileID: 4872430858150461795}
+  - component: {fileID: 8100000000000000000}
   m_Layer: 0
   m_Name: Spine
   m_TagString: Untagged
@@ -211,9 +212,6 @@ MonoBehaviour:
   initialSkinName: 
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: 
-  startingLoop: 0
-  timeScale: 1
   freeze: 0
   layoutScaleMode: 0
   referenceSize: {x: 100, y: 100}
@@ -234,18 +232,34 @@ MonoBehaviour:
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  meshGenerator:
-    settings:
-      useClipping: 1
-      zSpacing: 0
-      tintBlack: 0
-      canvasGroupCompatible: 1
-      pmaVertexColors: 0
-      addNormals: 0
-      calculateTangents: 0
-      immutableTriangles: 0
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    canvasGroupCompatible: 1
+    pmaVertexColors: 0
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1040668243059050473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SkeletonAnimation
   updateTiming: 1
+  animationName:
+  loop: 0
+  timeScale: 1
   unscaledTime: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &1197014608289499104
 GameObject:
   m_ObjectHideFlags: 0

@@ -26,7 +26,7 @@ public class UnitPanel : SerializedMonoBehaviour, MMEventListener<UnitEvent>, MM
 
     [Header("Stats")]
     [SerializeField] ElementsData elements;
-    [SerializeField] Dictionary<Attribute, IconTextItem> stats;
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<Attribute, IconTextItem> stats;
     [SerializeField] Color defaultStatColor = Color.white;
     [SerializeField] Color enhancedStatColor = Color.white;
 
@@ -105,9 +105,9 @@ public class UnitPanel : SerializedMonoBehaviour, MMEventListener<UnitEvent>, MM
             MergeStateData mergeData = _data.GetMergeData(0);
             if (mergeData != null) {
                 avatar.skeletonDataAsset = mergeData.spineData;
-                if (_data.animations.ContainsKey(AnimationState.Idle)) 
-                    avatar.startingAnimation = _data.animations[AnimationState.Idle].name;
                 avatar.Initialize(true);
+                if (_data.animations.ContainsKey(AnimationState.Idle))
+                    avatar.GetComponent<SkeletonAnimation>().AnimationName = _data.animations[AnimationState.Idle].name;
             }
         }
     }

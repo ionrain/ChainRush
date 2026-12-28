@@ -33,10 +33,6 @@ EditorBuildSettings:
     path: Assets/Game/FrameworkUI/Scenes/Integration/FrameworkSurviveGameplay.unity
     guid: e2028c78ee1d74f53b6e359b6c8fc32b
   m_configObjects:
-    com.unity.addressableassets: {fileID: 11400000, guid: 0e9d5fee86d1f4f568076d277ec6c3a9,
-      type: 2}
-    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f,
-      type: 2}
-    com.unity.localization.settings: {fileID: 11400000, guid: 0d33e15d59a0b43f88fb04b8b8d617c4,
-      type: 2}
-  m_UseUCBPForAssetBundles: 0
+    com.unity.addressableassets: {fileID: 11400000, guid: 0e9d5fee86d1f4f568076d277ec6c3a9, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 0d33e15d59a0b43f88fb04b8b8d617c4, type: 2}

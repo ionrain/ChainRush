@@ -21,9 +21,9 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
     [SerializeField] bool debug;
 
     [Header("Animations")]
-    [SerializeField] Dictionary<AnimationState, SpineAnimationData> animations = new Dictionary<AnimationState, SpineAnimationData>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<AnimationState, SpineAnimationData> animations = new Dictionary<AnimationState, SpineAnimationData>();
     [Header("Animation events")]
-    [SerializeField] Dictionary<string, UnityEvent> events = new Dictionary<string, UnityEvent>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<string, UnityEvent> events = new Dictionary<string, UnityEvent>();
 
     AnimationState _state;
 
@@ -33,10 +33,10 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
 
     public void Setup(SkeletonDataAsset asset, string skin, Dictionary<AnimationState, SpineAnimationData> spineAnimations) {
         if (spine != null) {
-            spine.skeletonDataAsset = asset;
+            spine.Renderer.SkeletonDataAsset = asset;
             spine.ClearState();
             if (skin.Length > 0)
-                spine.initialSkinName = skin;
+                spine.Renderer.InitialSkinName = skin;
             animations = spineAnimations;
             spine.Initialize(true);
             _state = AnimationState.None;
@@ -45,9 +45,10 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
     }
 
     protected void Setup() {
-        if (spine != null && spine.state != null) {
-            spine.state.Event -= HandleAnimationEvent;
-            spine.state.Event += HandleAnimationEvent;
+        var animationState = spine != null ? spine.AnimationState : null;
+        if (animationState != null) {
+            animationState.Event -= HandleAnimationEvent;
+            animationState.Event += HandleAnimationEvent;
         }
     }
 
@@ -96,9 +97,10 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
     }
 
     public void PlayAnimation(AnimationState state, bool add = false) {
-        if (spine != null && spine.state != null && animations.ContainsKey(state)) {
+        var animationState = spine != null ? spine.AnimationState : null;
+        if (animationState != null && animations.ContainsKey(state)) {
             if (debug)
-                Debug.LogFormat("SpineSkeletonModel PlayAnimation: Changing state from {0} to {1} for {2}", _state, state, spine.skeletonDataAsset.name);
+                Debug.LogFormat("SpineSkeletonModel PlayAnimation: Changing state from {0} to {1} for {2}", _state, state, spine.Renderer.SkeletonDataAsset.name);
             
             SpineAnimationData data = animations[state];
             if (data != null) {
@@ -106,7 +108,7 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
                 
                 SpineAnimationData lastData = animations.GetValueOrDefault(_state, null);
                 if (lastData != null && lastData.track == data.track) {
-                    var tracks = spine.AnimationState.Tracks.Items;
+                    var tracks = animationState.Tracks.Items;
                     if (tracks.Length > data.track && tracks[data.track] != null) {
                         var track = tracks[data.track];
                         playing = !track.IsEmptyAnimation && !track.IsComplete;
@@ -114,9 +116,9 @@ public class SpineSkeletonModel : SerializedMonoBehaviour {
                 }
 
                 if ((data.dontInterruptStates.Contains(_state) && playing) || add)
-                    spine.state.AddAnimation(data.track, data.name, data.loop, 0);
+                    animationState.AddAnimation(data.track, data.name, data.loop, 0);
                 else
-                    spine.state.SetAnimation(data.track, data.name, data.loop);
+                    animationState.SetAnimation(data.track, data.name, data.loop);
                      
 
                 if (data.addAfter != AnimationState.None)

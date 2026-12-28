@@ -27,8 +27,9 @@ public class UnitCard : MonoBehaviour {
             if (mergeData != null) {
                 skeletonGraphic.skeletonDataAsset = mergeData.spineData;
                 skeletonGraphic.Clear();
-                skeletonGraphic.AnimationState.ClearTracks();
-                skeletonGraphic.AnimationState.SetAnimation(0, data.animations.GetValueOrDefault(AnimationState.Idle, null)?.name ?? "Idle", true);
+                var state = skeletonGraphic.GetComponent<SkeletonAnimation>().AnimationState;
+                state.ClearTracks();
+                state.SetAnimation(0, data.animations.GetValueOrDefault(AnimationState.Idle, null)?.name ?? "Idle", true);
 
                 if (skillPrefab != null && skillsRoot != null) {
                     skillsRoot.DestroyChildren();

@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.Events;
 
 public class TutorialPanel : SerializedMonoBehaviour {
-    [SerializeField] Dictionary<int, UnityEvent> substeps = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<int, UnityEvent> substeps = new();
     [SerializeField] UnityEvent OnHide;
 
     public bool Visible { get; private set; }

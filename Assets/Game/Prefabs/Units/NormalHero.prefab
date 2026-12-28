@@ -135777,7 +135777,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 389258819604948666}
+  skeletonRenderer: {fileID: 8100000000000000003}
   boneName: b_Root
   followXYPosition: 1
   followZPosition: 1
@@ -203513,6 +203513,7 @@ GameObject:
   - component: {fileID: 280525614310933063}
   - component: {fileID: 6182842896746809985}
   - component: {fileID: 4112748165417988261}
+  - component: {fileID: 8100000000000000000}
   m_Layer: 10
   m_Name: Spine
   m_TagString: Untagged
@@ -203604,6 +203605,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
+  unscaledTime: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3958669369683979063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e075b9a3e08e2f74fbd651c858ab16ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   skeletonDataAsset: {fileID: 11400000, guid: 48a124120320e40b1993750d6c070602, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
@@ -203611,30 +203630,23 @@ MonoBehaviour:
   initialFlipY: 0
   updateWhenInvisible: 3
   separatorSlotNames: []
-  zSpacing: 0
-  useClipping: 1
-  immutableTriangles: 0
-  pmaVertexColors: 1
   clearStateOnDisable: 0
-  tintBlack: 0
   singleSubmesh: 0
   fixDrawOrder: 0
-  addNormals: 0
-  calculateTangents: 0
   maskInteraction: 0
-  maskMaterials:
-    materialsMaskDisabled: []
-    materialsInsideMask: []
-    materialsOutsideMask: []
   disableRenderingOnOverride: 1
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  updateTiming: 1
-  unscaledTime: 0
-  _animationName: Idle
-  loop: 1
-  timeScale: 1
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &3960729459005465181
 GameObject:
   m_ObjectHideFlags: 0
@@ -248486,6 +248498,7 @@ GameObject:
   - component: {fileID: 3349806641324359103}
   - component: {fileID: 9137946940344955363}
   - component: {fileID: 157177611293286859}
+  - component: {fileID: 8100000000000000001}
   m_Layer: 10
   m_Name: Spine
   m_TagString: Untagged
@@ -248577,6 +248590,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
+  unscaledTime: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5090350365852554834}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e075b9a3e08e2f74fbd651c858ab16ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   skeletonDataAsset: {fileID: 11400000, guid: 1de2d7f40906049e4a65874529924824, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
@@ -248584,30 +248615,23 @@ MonoBehaviour:
   initialFlipY: 0
   updateWhenInvisible: 3
   separatorSlotNames: []
-  zSpacing: 0
-  useClipping: 1
-  immutableTriangles: 0
-  pmaVertexColors: 1
   clearStateOnDisable: 0
-  tintBlack: 0
   singleSubmesh: 0
   fixDrawOrder: 0
-  addNormals: 0
-  calculateTangents: 0
   maskInteraction: 0
-  maskMaterials:
-    materialsMaskDisabled: []
-    materialsInsideMask: []
-    materialsOutsideMask: []
   disableRenderingOnOverride: 1
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  updateTiming: 1
-  unscaledTime: 0
-  _animationName: Idle
-  loop: 1
-  timeScale: 1
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &5165935742210035374
 GameObject:
   m_ObjectHideFlags: 0
@@ -248620,6 +248644,7 @@ GameObject:
   - component: {fileID: 8261206393196980190}
   - component: {fileID: 2633705445053951768}
   - component: {fileID: 5211361121574262076}
+  - component: {fileID: 8100000000000000002}
   m_Layer: 10
   m_Name: Spine
   m_TagString: Untagged
@@ -248711,6 +248736,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  updateTiming: 1
+  animationName: Unit
+  loop: 1
+  timeScale: 1
+  unscaledTime: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5165935742210035374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e075b9a3e08e2f74fbd651c858ab16ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   skeletonDataAsset: {fileID: 11400000, guid: 9195547d3cb9c432c942eab7e6b3672b, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
@@ -248718,30 +248761,23 @@ MonoBehaviour:
   initialFlipY: 0
   updateWhenInvisible: 3
   separatorSlotNames: []
-  zSpacing: 0
-  useClipping: 1
-  immutableTriangles: 0
-  pmaVertexColors: 1
   clearStateOnDisable: 0
-  tintBlack: 0
   singleSubmesh: 0
   fixDrawOrder: 0
-  addNormals: 0
-  calculateTangents: 0
   maskInteraction: 0
-  maskMaterials:
-    materialsMaskDisabled: []
-    materialsInsideMask: []
-    materialsOutsideMask: []
   disableRenderingOnOverride: 1
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  updateTiming: 1
-  unscaledTime: 0
-  _animationName: Unit
-  loop: 1
-  timeScale: 1
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &5229849400795099014
 GameObject:
   m_ObjectHideFlags: 0
@@ -248835,7 +248871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 933973384363051144}
+  skeletonRenderer: {fileID: 8100000000000000004}
   boneName: b_Root
   followXYPosition: 1
   followZPosition: 0
@@ -248857,6 +248893,7 @@ GameObject:
   - component: {fileID: 4390894698556561603}
   - component: {fileID: 7359854106312345386}
   - component: {fileID: 389258819604948666}
+  - component: {fileID: 8100000000000000003}
   m_Layer: 10
   m_Name: Spine
   m_TagString: Untagged
@@ -248948,6 +248985,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  updateTiming: 1
+  animationName: Unit
+  loop: 1
+  timeScale: 1
+  unscaledTime: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5305621634669762062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e075b9a3e08e2f74fbd651c858ab16ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   skeletonDataAsset: {fileID: 11400000, guid: 01165cd0e156e452cb63399987cdb6c4, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
@@ -248955,30 +249010,23 @@ MonoBehaviour:
   initialFlipY: 0
   updateWhenInvisible: 3
   separatorSlotNames: []
-  zSpacing: 0
-  useClipping: 1
-  immutableTriangles: 0
-  pmaVertexColors: 1
   clearStateOnDisable: 0
-  tintBlack: 0
   singleSubmesh: 0
   fixDrawOrder: 0
-  addNormals: 0
-  calculateTangents: 0
   maskInteraction: 0
-  maskMaterials:
-    materialsMaskDisabled: []
-    materialsInsideMask: []
-    materialsOutsideMask: []
   disableRenderingOnOverride: 1
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  updateTiming: 1
-  unscaledTime: 0
-  _animationName: Unit
-  loop: 1
-  timeScale: 1
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &5363095646532728901
 GameObject:
   m_ObjectHideFlags: 0
@@ -249024,7 +249072,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 4112748165417988261}
+  skeletonRenderer: {fileID: 8100000000000000000}
   boneName: b_Root
   followXYPosition: 1
   followZPosition: 0
@@ -270142,7 +270190,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 157177611293286859}
+  skeletonRenderer: {fileID: 8100000000000000001}
   boneName: b_Shadow
   followXYPosition: 0
   followZPosition: 0
@@ -300197,7 +300245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 157177611293286859}
+  skeletonRenderer: {fileID: 8100000000000000001}
   boneName: b_Freeze
   followXYPosition: 1
   followZPosition: 0
@@ -376187,6 +376235,7 @@ GameObject:
   - component: {fileID: 1186211318484387091}
   - component: {fileID: 8471299012572832740}
   - component: {fileID: 933973384363051144}
+  - component: {fileID: 8100000000000000004}
   m_Layer: 10
   m_Name: Spine
   m_TagString: Untagged
@@ -376278,6 +376327,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  updateTiming: 1
+  animationName: Idle
+  loop: 1
+  timeScale: 1
+  unscaledTime: 0
+  wasDeprecatedTransferred: 1
+--- !u!114 &8100000000000000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8502402558355298309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e075b9a3e08e2f74fbd651c858ab16ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
   skeletonDataAsset: {fileID: 11400000, guid: 23fd93f2097894984b7156677bac36ba, type: 2}
   initialSkinName: 
   fixPrefabOverrideViaMeshFilter: 2
@@ -376285,30 +376352,23 @@ MonoBehaviour:
   initialFlipY: 0
   updateWhenInvisible: 3
   separatorSlotNames: []
-  zSpacing: 0
-  useClipping: 1
-  immutableTriangles: 0
-  pmaVertexColors: 1
   clearStateOnDisable: 0
-  tintBlack: 0
   singleSubmesh: 0
   fixDrawOrder: 0
-  addNormals: 0
-  calculateTangents: 0
   maskInteraction: 0
-  maskMaterials:
-    materialsMaskDisabled: []
-    materialsInsideMask: []
-    materialsOutsideMask: []
   disableRenderingOnOverride: 1
   physicsPositionInheritanceFactor: {x: 1, y: 1}
   physicsRotationInheritanceFactor: 1
   physicsMovementRelativeTo: {fileID: 0}
-  updateTiming: 1
-  unscaledTime: 0
-  _animationName: Idle
-  loop: 1
-  timeScale: 1
+  meshSettings:
+    useClipping: 1
+    zSpacing: 0
+    tintBlack: 0
+    pmaVertexColors: 1
+    addNormals: 0
+    calculateTangents: 0
+    immutableTriangles: 0
+  wasDeprecatedTransferred: 1
 --- !u!1 &8546880923773883268
 GameObject:
   m_ObjectHideFlags: 0
@@ -386084,7 +386144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1fd8daaed7b64148a34acb96ba14ce1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  skeletonRenderer: {fileID: 4112748165417988261}
+  skeletonRenderer: {fileID: 8100000000000000000}
   boneName: b_Cord
   followXYPosition: 1
   followZPosition: 0

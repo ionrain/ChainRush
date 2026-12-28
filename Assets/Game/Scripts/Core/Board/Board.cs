@@ -39,7 +39,7 @@ public class Board : SerializedMonoBehaviour, MMEventListener<LevelLoadEvent>, M
     
     [Header("Cell Items")]
     [SerializeField] Transform itemsRoot;
-    [SerializeField] Dictionary<CellItemType, CellItem> itemPrefabs = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<CellItemType, CellItem> itemPrefabs = new();
 
     [Header("Events")]
     [SerializeField] UnityEvent OnBoardShow;

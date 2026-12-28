@@ -45,7 +45,7 @@ public class BoardUi : SerializedMonoBehaviour, MMEventListener<LevelLoadEvent>,
     public float PanelHeightPercent => panelHeightPercent;
     [SerializeField] GridLayoutGroup cellContainer;
     [SerializeField] CellUi cellPrefab;
-    [SerializeField] Dictionary<CellItemType, Color> cellColors = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<CellItemType, Color> cellColors = new();
 
     [Header("Item Data")]
     [SerializeField] ResourcesData resourcesData;

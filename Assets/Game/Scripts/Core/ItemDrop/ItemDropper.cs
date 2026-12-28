@@ -67,7 +67,7 @@ public class DropData {
 public class ItemDropper : SimplePoolUser, MMEventListener<ItemDropRequestEvent> {
     [Header("Item Dropper")]
     [SerializeField] protected int channelId = 0;
-    [SerializeField] protected Dictionary<int, DropData> dropList = new Dictionary<int, DropData>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<int, DropData> dropList = new Dictionary<int, DropData>();
 
     [Header("Exclusions")]
     [SerializeField] protected List<GameObject> dontDropOnStageComplete = new List<GameObject>();

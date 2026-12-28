@@ -4,7 +4,7 @@ using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class ResourcesBalancePanel : SerializedMonoBehaviour, MMEventListener<BalanceResourcesEvent>, MMEventListener<UnitEvent> {
-    [SerializeField] Dictionary<ResourceType, IconTextItem> items = new Dictionary<ResourceType, IconTextItem>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<ResourceType, IconTextItem> items = new Dictionary<ResourceType, IconTextItem>();
     [SerializeField] RectTransform itemsRoot;
     [SerializeField] ResourcesData resourcesData;
     [SerializeField] IconTextItem prefab;

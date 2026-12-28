@@ -40,10 +40,11 @@ public class SpineTextItem : MonoBehaviour {
         if (spine != null && spineAsset != null) {
             spine.skeletonDataAsset = spineAsset;
             spine.Clear();
-            spine.AnimationState.ClearTracks();
+            var state = spine.GetComponent<SkeletonAnimation>().AnimationState;
+            state.ClearTracks();
             var animation = spine.Skeleton.Data.FindAnimation(animationName);
             if (animation != null)
-                spine.AnimationState.SetAnimation(0, animationName, true);
+                state.SetAnimation(0, animationName, true);
         }
     }
 }

@@ -24,10 +24,10 @@ public class UnitManager : SerializedMonoBehaviour, MMEventListener<LevelLoadEve
     [SerializeField] AllUnitsData unitsData;
     [SerializeField] BuffsData buffsData;    
     [SerializeField] AttributesData attributes;
-    [SerializeField] Dictionary<LevelGoalType, Unit> heroPrefabs = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<LevelGoalType, Unit> heroPrefabs = new();
     [SerializeField] Transform heroSpawnPoint;
     [SerializeField] Unit unitPrefab;
-    [SerializeField] Dictionary<UnitSpeciality, BoxCollider2D> spawnAreas = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<UnitSpeciality, BoxCollider2D> spawnAreas = new();
 
     [Header("AI Profiles")]
     [SerializeField] List<UnitAIProfileEntry> aiProfileEntries = new();
@@ -48,7 +48,7 @@ public class UnitManager : SerializedMonoBehaviour, MMEventListener<LevelLoadEve
 
     Dictionary<UnitSpeciality, UnitAIProfile> _aiProfiles = new();
     Dictionary<UnitSpeciality, int> _slotCounters = new();
-    Dictionary<int, int> _enemyAssignedCount = new();
+    Dictionary<UnityEngine.EntityId, int> _enemyAssignedCount = new();
 
     bool _showHealthBars = true;
 
@@ -76,15 +76,15 @@ public class UnitManager : SerializedMonoBehaviour, MMEventListener<LevelLoadEve
 
     // --- Target Distribution API ---
 
-    public int GetAssignedCount(int instanceId) {
+    public int GetAssignedCount(UnityEngine.EntityId instanceId) {
         return _enemyAssignedCount.GetValueOrDefault(instanceId, 0);
     }
 
-    public void ReserveEnemy(int instanceId) {
+    public void ReserveEnemy(UnityEngine.EntityId instanceId) {
         _enemyAssignedCount[instanceId] = _enemyAssignedCount.GetValueOrDefault(instanceId, 0) + 1;
     }
 
-    public void ReleaseEnemy(int instanceId) {
+    public void ReleaseEnemy(UnityEngine.EntityId instanceId) {
         if (_enemyAssignedCount.TryGetValue(instanceId, out int count)) {
             if (count <= 1)
                 _enemyAssignedCount.Remove(instanceId);

@@ -11,9 +11,14 @@ android {
     namespace "com.unity3d.player"
     ndkPath "**NDKPATH**"
     ndkVersion "**NDKVERSION**"
-
-    compileSdk **APIVERSION**
-    buildToolsVersion = "**BUILDTOOLS**"
+    compileSdk {
+        version release(getProperty("unity.compileSdkVersionMajor") as int) {
+            if ((getProperty("unity.compileSdkVersionMinor") as int) > 0) {
+                minorApiLevel getProperty("unity.compileSdkVersionMinor") as int
+            }
+        }
+    }
+    buildToolsVersion "**BUILDTOOLS**"
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
@@ -27,8 +32,6 @@ android {
             abiFilters **ABIFILTERS**
             debugSymbolLevel **DEBUGSYMBOLLEVEL**
         }
-        versionCode **VERSIONCODE**
-        versionName '**VERSIONNAME**'
         consumerProguardFiles 'proguard-unity.txt'**USER_PROGUARD**
 **DEFAULT_CONFIG_SETUP**
     }

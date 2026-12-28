@@ -985,9 +985,10 @@ namespace Sirenix.OdinInspector.Modules.Addressables.Editor
                     searchFilter += $"t:{filterType.Name} ";
                 }
 
-                IEnumerator<HierarchyProperty> enumerator = AssetDatabase_Internals.EnumerateAllAssets(searchFilter, false, AssetDatabaseSearchArea.InAssetsOnly);
+                var current = new HierarchyIterator("Assets", false);
+                current.SetSearchFilter(searchFilter, 0);
 
-                if (enumerator.MoveNext())
+                if (current.Next(null))
                 {
                     var addedGuids = new HashSet<string>();
 
@@ -1007,8 +1008,6 @@ namespace Sirenix.OdinInspector.Modules.Addressables.Editor
 
                     do
                     {
-                        HierarchyProperty current = enumerator.Current;
-
                         if (addedGuids.Contains(current.guid) || !current.isMainRepresentation)
                         {
                             continue;
@@ -1024,7 +1023,7 @@ namespace Sirenix.OdinInspector.Modules.Addressables.Editor
                         }
                         else
                         {
-                            string path = AssetDatabase.GetAssetPath(current.instanceID);
+                            string path = AssetDatabase.GUIDToAssetPath(current.guid);
 
                             if (!current.isFolder)
                             {
@@ -1040,7 +1039,7 @@ namespace Sirenix.OdinInspector.Modules.Addressables.Editor
 
                             tree.Add($"{NON_ADDRESSABLES_ITEM_NAME}/{path}", entry, current.icon);
                         }
-                    } while (enumerator.MoveNext());
+                    } while (current.Next(null));
 
                     nonAddressablesItem.ChildMenuItems.SortMenuItemsByName();
                 }

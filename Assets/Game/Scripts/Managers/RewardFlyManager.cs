@@ -27,8 +27,8 @@ public class RewardFlyData {
 }
 
 public class RewardFlyManager : SerializedMonoBehaviour, MMEventListener<RewardFlyEvent> {
-    [SerializeField] Dictionary<ResourceType, RewardFlyData> resources = new();
-    [SerializeField] Dictionary<UnitType, RewardFlyData> unitCards = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<ResourceType, RewardFlyData> resources = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] Dictionary<UnitType, RewardFlyData> unitCards = new();
     [SerializeField] float duration = 1f;
     [SerializeField] float initialDelay = 0.5f;
     [SerializeField] float flyDelay = 0.5f;

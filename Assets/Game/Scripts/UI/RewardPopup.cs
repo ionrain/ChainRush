@@ -15,7 +15,7 @@ public class RewardPopup : Popup<IRewardList>, MMEventListener<RewardEvent> {
     [SerializeField] protected Transform itemsRoot;
     [SerializeField] protected Transform unitRewardRoot;
     [SerializeField] protected RewardsData rewardsData;
-    [SerializeField] protected Dictionary<RewardType, IconTextItem> itemPrefabs = new Dictionary<RewardType, IconTextItem>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<RewardType, IconTextItem> itemPrefabs = new Dictionary<RewardType, IconTextItem>();
     [SerializeField] protected LocalizedString inventoryPattern;
     [SerializeField] protected bool spawnUnitRewardSeparately;
 

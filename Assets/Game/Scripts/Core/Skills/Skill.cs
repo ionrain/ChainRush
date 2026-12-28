@@ -22,7 +22,7 @@ public class Skill : SerializedMonoBehaviour {
     [SerializeField] protected UnityEvent OnDeactivate;
 
     [Header("Feedbacks")]
-    [SerializeField] protected Dictionary<int, MMFeedbacks> feedbacks = new();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<int, MMFeedbacks> feedbacks = new();
     protected Dictionary <Element, float> _multipliers = new();
     protected float _skillSpeed = 1;
     protected int _level = -1;

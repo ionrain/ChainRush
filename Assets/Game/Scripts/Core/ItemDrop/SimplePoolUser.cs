@@ -5,7 +5,7 @@ using UnityEngine;
 
 public class SimplePoolUser : SerializedMonoBehaviour {
     [Header("Simple Pool User")]
-    [SerializeField] protected Dictionary<GameObject, int> poolerObjects = new Dictionary<GameObject, int>();
+    [System.NonSerialized, Sirenix.Serialization.OdinSerialize] protected Dictionary<GameObject, int> poolerObjects = new Dictionary<GameObject, int>();
     protected Dictionary<GameObject, MMSimpleObjectPooler> _poolers = new Dictionary<GameObject, MMSimpleObjectPooler>();
 
     public virtual void SetupPools() {
